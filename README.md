@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey all, I'm RichardG70216 🍵
 
-<!--
-**RichardG70216/RichardG70216** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Japanese & English speaker
 
-Here are some ideas to get you started:
+### Off-screen
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enjoys basketball and electronics
+- Weekends are for side projects and long walks
+
+### Currently
+
+- 🧪 Exploring Python
+- 📚 Learning Kotlin and Python
+- 🔨 Building my dotfiles
+
+### Curious about
+
+- performance
+- APIs
+- developer tooling
+
+### Daily drivers
+
+- `Perl`
+- `JavaScript`
+- `Python & Django`
+- `Go & Docker`
+- `C#`
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
